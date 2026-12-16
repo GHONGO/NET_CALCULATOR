@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+coverage/
+npm-debug.log*
+
+# Local payslips provided for payroll analysis; never commit personal records.
+/september.pdf
+/october.pdf
+/november.pdf
