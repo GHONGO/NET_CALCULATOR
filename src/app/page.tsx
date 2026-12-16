@@ -396,8 +396,7 @@ export default function Home() {
             <div className="named-amount-list deduction-list">
               <h4>Other post-tax deductions</h4>
               <p className="field-hint">
-                Add optional deductions by name. Do not include the Rukisha
-                salary advance.
+                Add optional deductions by name.
               </p>
               {deductions.map((item) => (
                 <NamedAmountRow
@@ -467,8 +466,8 @@ export default function Home() {
               </li>
             </ul>
             <p className="policy-footnote">
-              The Rukisha salary advance is excluded. Percentage contributions
-              are rounded to the nearest shilling to match the payslips.
+              Percentage contributions are rounded to the nearest shilling to
+              match the payslips.
             </p>
           </section>
 

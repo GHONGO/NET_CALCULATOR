@@ -1,6 +1,6 @@
 # Kenyan Net Pay Calculator
 
-A client-side Next.js calculator for estimating monthly take-home pay in Kenya. It applies the Kenyan PAYE bands and statutory deductions, together with the recurring pension, post-retirement medical, and staff benevolent contributions identified in the supplied September-November 2026 payslips. The Rukisha salary advance is intentionally excluded.
+A client-side Next.js calculator for estimating monthly take-home pay in Kenya. It applies the Kenyan PAYE bands and statutory deductions, together with the recurring pension, post-retirement medical, and staff benevolent contributions identified in the supplied September-November 2026 payslips.
 
 The calculator does not save salary details or send them to a server. It is an estimate, not tax or payroll advice.
 
@@ -23,7 +23,7 @@ Open [http://localhost:3000](http://localhost:3000).
 1. Choose **Gross pay only** for a quick estimate when you know only the total monthly gross (for example, when estimating a new salary after a promotion).
 2. Or choose **Itemize earnings** to add basic pay, allowances, bonuses, or other earnings as separately named amounts. The calculator totals these items to determine gross pay.
 3. Add taxable non-cash benefits when applicable.
-4. Optionally enter qualifying mortgage interest and insurance premiums, or add named post-tax deductions. The Rukisha salary advance is intentionally not included.
+4. Optionally enter qualifying mortgage interest and insurance premiums, or add named post-tax deductions.
 5. Select **Calculate take-home pay** to see taxable pay, PAYE, statutory deductions, workplace contributions, named earning items, and estimated net pay.
 
 Both pay-entry modes use the same statutory and workplace deduction rules. Gross-only mode treats the amount entered as gross cash pay; it does not attempt to infer a salary/allowance split.
@@ -37,7 +37,6 @@ Workplace rules currently modelled:
 - SHIF: 2.75% of gross cash pay, with the KSh 300 minimum when pay is non-zero.
 - Affordable Housing Levy: 1.5% of gross cash pay.
 - Percentage-based payroll deductions and taxable pay for PAYE are rounded to the nearest shilling, matching the payslips; PAYE output is kept to cents.
-- The Rukisha salary advance is not included.
 
 ## Production build
 
